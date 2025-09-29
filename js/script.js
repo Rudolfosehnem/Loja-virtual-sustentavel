@@ -10,8 +10,11 @@ sections.forEach(section=>observer.observe(section));
 // Back-to-top
 const topBtn = document.getElementById('topBtn');
 window.onscroll = function(){
-    if(document.body.scrollTop>200||document.documentElement.scrollTop>200){topBtn.style.display="block";}
-    else{topBtn.style.display="none";}
+    if(document.body.scrollTop>200 || document.documentElement.scrollTop>200){
+        topBtn.style.display="block";
+    } else {
+        topBtn.style.display="none";
+    }
 };
 topBtn.addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
 
@@ -38,8 +41,14 @@ const prevBtn = document.querySelector('.prev');
 const nextBtn = document.querySelector('.next');
 let index = 0;
 const slideWidth = slides[0].offsetWidth + 20;
-nextBtn.addEventListener('click',()=>{if(index<slides.length-3)index++;track.style.transform=`translateX(-${slideWidth*index}px)`;});
-prevBtn.addEventListener('click',()=>{if(index>0)index--;track.style.transform=`translateX(-${slideWidth*index}px)`;});
+nextBtn.addEventListener('click',()=>{
+    if(index < slides.length-3) index++;
+    track.style.transform=`translateX(-${slideWidth*index}px)`;
+});
+prevBtn.addEventListener('click',()=>{
+    if(index > 0) index--;
+    track.style.transform=`translateX(-${slideWidth*index}px)`;
+});
 
 // Banner rotativo
 const bannerTrack = document.querySelector('.banner-slide');
