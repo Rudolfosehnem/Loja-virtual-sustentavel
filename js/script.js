@@ -9,7 +9,7 @@ const PRODUCTS = [
     id: 'p-kinetic-01',
     title: 'Carregador Cinético',
     price: 149.90,
-    img: 'img/carregador.cinetico.png ',
+    img: 'img/carregador.cinetico.png',
     desc: 'Converte movimento em energia. Compacto e sustentável.'
   },
   {
@@ -32,6 +32,34 @@ const PRODUCTS = [
     price: 29.90,
     img: 'img/bolsa-ecologica.jpg',
     desc: 'Algodão orgânico, resistente e dobrável.'
+  },
+  {
+    id: 'p-copo-01',
+    title: 'Copo Reutilizável de Bambu',
+    price: 34.90,
+    img: 'img/copo.png',
+    desc: 'Feito com fibras naturais de bambu. Leve, durável e ecológico.'
+  },
+  {
+    id: 'p-kit-horta-01',
+    title: 'Mini Horta Sustentável',
+    price: 59.90,
+    img: 'img/horta.png',
+    desc: 'Cultive temperos em casa com materiais biodegradáveis.'
+  },
+  {
+    id: 'p-garrafa-01',
+    title: 'Garrafa Térmica Inox Eco',
+    price: 89.90,
+    img: 'img/garrafa.jfif',
+    desc: 'Mantém a bebida fria ou quente por horas, livre de plástico.'
+  },
+  {
+    id: 'p-sabonete-01',
+    title: 'Sabonete Natural Vegano',
+    price: 19.90,
+    img: 'img/sabonete.jfif',
+    desc: 'Produzido artesanalmente com óleos vegetais e essências naturais.'
   }
 ];
 
