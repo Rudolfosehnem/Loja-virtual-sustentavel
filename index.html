@@ -1,140 +1,183 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eco Energy</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eco Energy — Loja</title>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header>
-    <h1>Eco Energy</h1>
-    <p>Tecnologia e Sustentabilidade em um só lugar</p>
-</header>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <h1>Eco Energy</h1>
+      <p class="tagline">Tecnologia e Sustentabilidade em um só lugar</p>
+    </div>
 
-<nav>
+    <div class="header-actions">
+      <button id="cartBtn" class="icon-btn" aria-label="Abrir carrinho">
+        🧺 <span id="cartCount" class="cart-count">0</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="main-nav" role="navigation" aria-label="Menu principal">
     <a href="#home">Home</a>
     <a href="#loja">Loja</a>
     <a href="#sobre">Sobre Nós</a>
     <a href="#blog">Blog</a>
     <a href="#faq">FAQ</a>
     <a href="#contato">Contato</a>
-</nav>
+  </nav>
+</header>
 
-<!-- Home -->
-<section id="home">
+<main>
+  <!-- Home -->
+  <section id="home" class="section">
     <h2>Bem-vindo à Eco Energy</h2>
     <p>Descubra produtos inovadores e sustentáveis que fazem a diferença para você e para o planeta.</p>
-    <div class="banner-container">
-        <div class="banner-slide">
-            <div class="banner-item">
-                <img src="img/banner1.jpg" alt="Banner 1">
-                <div class="banner-text">Novo Carregador Cinético - Sustentabilidade em movimento!</div>
-            </div>
-            <div class="banner-item">
-                <img src="img/banner2.jpg" alt="Banner 2">
-                <div class="banner-text">Vela Aromática Sustentável - Aromas relaxantes para o seu lar.</div>
-            </div>
-            <div class="banner-item">
-                <img src="img/banner3.jpg" alt="Banner 3">
-                <div class="banner-text">Kit Jardim Indoor - Traga mais verde para seu espaço!</div>
-            </div>
-        </div>
-    </div>
-</section>
 
-<!-- Loja -->
-<section id="loja">
+    <div class="banner-container" aria-hidden="false">
+      <div class="banner-slide" id="bannerTrack">
+        <div class="banner-item">
+          <img src="img/carregador.cinetico.png " alt="Carregador Cinético" loading="lazy">
+          <div class="banner-text">Novo Carregador Cinético — Sustentabilidade em movimento!</div>
+        </div>
+        <div class="banner-item">
+          <img src="img/vela.aromatica.png" alt="Vela Aromática" loading="lazy">
+          <div class="banner-text">Vela Aromática Sustentável — Aromas relaxantes para o seu lar.</div>
+        </div>
+        <div class="banner-item">
+          <img src="img/jardim.indoor.webp" alt="Kit Jardim Indoor" loading="lazy">
+          <div class="banner-text">Kit Jardim Indoor — Traga mais verde para seu espaço!</div>
+        </div>
+      </div>
+      <div class="banner-indicators" id="bannerDots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- Loja -->
+  <section id="loja" class="section">
     <h2>Nossa Loja</h2>
-    <div class="slider-container">
-        <button class="slider-btn prev">‹</button>
-        <div class="slider-track">
-            <div class="slide">
-                <img src="img/carregador.jpg" alt="Carregador Cinético">
-                <h3>Carregador Cinético</h3>
-                <p>Converte o movimento do seu corpo em energia. Sustentável e inovador.</p>
-            </div>
-            <div class="slide">
-                <img src="img/vela.jpg" alt="Vela Aromática">
-                <h3>Vela Aromática</h3>
-                <p>Feita com cera vegetal e essências naturais. Aromas relaxantes e embalagens ecológicas.</p>
-            </div>
-        </div>
-        <button class="slider-btn next">›</button>
-    </div>
-</section>
+    <p>Produtos pensados para um consumo consciente.</p>
 
-<!-- Sobre Nós -->
-<section id="sobre">
+    <div class="products-grid" id="productsGrid" aria-live="polite">
+      <!-- Produtos serão renderizados pelo JS -->
+    </div>
+  </section>
+
+  <!-- Sobre Nós -->
+  <section id="sobre" class="section">
     <h2>Sobre Nós</h2>
     <div class="sobre-cards">
-        <div class="sobre-card">
-            <h3>Missão</h3>
-            <p>Fornecer produtos inovadores e sustentáveis que impactam positivamente o planeta.</p>
-        </div>
-        <div class="sobre-card">
-            <h3>Visão</h3>
-            <p>Ser referência em soluções ecológicas e tecnológicas, inspirando consumo consciente.</p>
-        </div>
-        <div class="sobre-card">
-            <h3>Valores</h3>
-            <p>Sustentabilidade, Inovação, Ética e Qualidade guiando todas as nossas ações.</p>
-        </div>
+      <div class="sobre-card">
+        <h3>Missão</h3>
+        <p>Fornecer produtos inovadores e sustentáveis que impactam positivamente o planeta.</p>
+      </div>
+      <div class="sobre-card">
+        <h3>Visão</h3>
+        <p>Ser referência em soluções ecológicas e tecnológicas, inspirando consumo consciente.</p>
+      </div>
+      <div class="sobre-card">
+        <h3>Valores</h3>
+        <p>Sustentabilidade, Inovação, Ética e Qualidade guiando todas as nossas ações.</p>
+      </div>
     </div>
-</section>
+  </section>
 
-<!-- Blog -->
-<section id="blog">
+  <!-- Blog -->
+  <section id="blog" class="section">
     <h2>Blog / Novidades</h2>
     <div class="blog-item">
-        <h3>5 Dicas para um Dia a Dia Mais Sustentável</h3>
+      <h3>5 Dicas para um Dia a Dia Mais Sustentável</h3>
+      <div class="blog-body">
         <p>
-            1. Use sacolas reutilizáveis para suas compras.<br>
-            2. Prefira transporte público, bicicleta ou caminhada.<br>
-            3. Reduza o consumo de plástico descartável.<br>
-            4. Compre produtos locais e sustentáveis.<br>
-            5. Recicle corretamente todo o material possível.
+          1. Use sacolas reutilizáveis para suas compras.<br>
+          2. Prefira transporte público, bicicleta ou caminhada.<br>
+          3. Reduza o consumo de plástico descartável.<br>
+          4. Compre produtos locais e sustentáveis.<br>
+          5. Recicle corretamente todo o material possível.
         </p>
+      </div>
     </div>
     <div class="blog-item">
-        <h3>Lançamento do Novo Carregador Cinético</h3>
-        <p>
-            Nosso novo carregador é ainda mais eficiente, sustentável e compacto. Ideal para quem deseja tecnologia aliada à consciência ambiental.
-        </p>
+      <h3>Lançamento do Novo Carregador Cinético</h3>
+      <div class="blog-body">
+        <p>Nossa nova versão é mais eficiente, sustentável e compacta. Ideal para quem busca tecnologia aliada à consciência ambiental.</p>
+      </div>
     </div>
-</section>
+  </section>
 
-<!-- FAQ -->
-<section id="faq">
+  <!-- FAQ -->
+  <section id="faq" class="section">
     <h2>Perguntas Frequentes</h2>
     <div class="faq-item">
-        <h3>Como funciona o carregador cinético?</h3>
-        <p>Ele converte movimento em energia elétrica, armazenando na bateria interna.</p>
+      <h3>Como funciona o carregador cinético?</h3>
+      <div class="faq-body"><p>Ele converte movimento em energia elétrica, armazenando na bateria interna.</p></div>
     </div>
     <div class="faq-item">
-        <h3>As velas são 100% ecológicas?</h3>
-        <p>Sim, feitas com cera vegetal, essências naturais e embalagens recicláveis.</p>
+      <h3>As velas são 100% ecológicas?</h3>
+      <div class="faq-body"><p>Sim, feitas com cera vegetal, essências naturais e embalagens recicláveis.</p></div>
     </div>
-</section>
+  </section>
 
-<!-- Contato -->
-<section id="contato">
-    <h2>Contato</h2>
-    <form>
-        <input type="text" placeholder="Seu nome" required>
-        <input type="email" placeholder="Seu e-mail" required>
-        <textarea placeholder="Sua mensagem" rows="4" required></textarea>
-        <button type="submit">Enviar</button>
-    </form>
-</section>
+  <!-- Contato / Checkout -->
+  <section id="contato" class="section">
+    <h2>Contato / Finalizar Compra</h2>
 
-<button id="topBtn">↑</button>
+    <div class="contact-and-checkout">
+      <form id="contactForm" class="contact-form" aria-label="Formulário de contato">
+        <h3>Fale conosco</h3>
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <input type="email" id="email" placeholder="Seu e-mail" required>
+        <textarea id="mensagem" placeholder="Sua mensagem" rows="4" required></textarea>
+        <button type="submit" class="primary-btn">Enviar mensagem</button>
+        <p id="contactMsg" class="small-note" aria-live="polite"></p>
+      </form>
 
-<footer>
-    <p>Siga-nos nas redes sociais: Instagram | TikTok | Pinterest</p>
-    <p>&copy; 2025 Eco Energy. Todos os direitos reservados.</p>
+      <div class="checkout-sim" aria-label="Checkout simulado">
+        <h3>Resumo do Carrinho</h3>
+        <div id="miniCart" class="mini-cart"></div>
+        <button id="goToCart" class="primary-btn">Abrir carrinho / Finalizar</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Carrinho lateral -->
+<aside id="cartPanel" class="cart-panel" aria-hidden="true" role="dialog" aria-label="Carrinho de Compras">
+  <div class="cart-header">
+    <h3>Seu Carrinho</h3>
+    <button id="closeCart" class="icon-btn" aria-label="Fechar carrinho">✕</button>
+  </div>
+  <div id="cartItems" class="cart-items" aria-live="polite"></div>
+
+  <div class="cart-footer">
+    <div class="cart-totals">
+      <div>Subtotal:</div><div id="cartSubtotal">R$ 0,00</div>
+      <div>Frete:</div><div id="cartShipping">R$ 0,00</div>
+      <div class="total-line">Total:</div><div id="cartTotal" class="total-amount">R$ 0,00</div>
+    </div>
+
+    <div class="cart-actions">
+      <button id="clearCart" class="secondary-btn">Limpar carrinho</button>
+      <button id="checkoutBtn" class="primary-btn">Finalizar compra</button>
+    </div>
+    <p id="orderMsg" class="small-note" aria-live="polite"></p>
+  </div>
+</aside>
+
+<!-- Overlay quando carrinho aberto -->
+<div id="overlay" class="overlay" hidden></div>
+
+<!-- Botão voltar ao topo -->
+<button id="topBtn" title="Voltar ao topo">↑</button>
+
+<footer class="site-footer">
+  <p>Siga-nos nas redes sociais: Instagram | TikTok | Pinterest</p>
+  <p>&copy; 2025 Eco Energy. Todos os direitos reservados.</p>
 </footer>
 
 <script src="js/script.js" defer></script>
